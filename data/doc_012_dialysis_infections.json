@@ -1,0 +1,13 @@
+{
+  "id": "doc_012",
+  "title": "Infection Prevention and Management in Hemodialysis Centers",
+  "content": "Infection control in hemodialysis centers is critical due to the immunocompromised state of patients and shared treatment environment. Bloodstream infections occur at rates 10-100 times higher than the general population. Central venous catheters are the highest risk access type, with infection rates of 2-5 episodes per 1000 catheter-days. Prevention strategies include strict adherence to hand hygiene, use of chlorhexidine for catheter care, and antimicrobial lock solutions. Hepatitis B vaccination is mandatory for all patients and staff, with regular serologic monitoring. Hepatitis C transmission, while rare, requires strict adherence to infection control practices including dedicated machines for positive patients in some centers. Staphylococcus aureus is the most common cause of access-related infections, with MRSA prevalence varying by region. Treatment typically involves systemic antibiotics with consideration for catheter removal in severe cases. Surveillance cultures and decolonization protocols may reduce infection rates. Environmental cleaning and disinfection between patients is essential. Staff education and competency assessment ensure consistent implementation of infection control measures. Quality improvement initiatives focus on reducing catheter use and improving access care practices.",
+  "publication_date": "2023-07-15",
+  "specialty": "dialysis",
+  "evidence_level": "cohort_study",
+  "source_url": "https://example.com/dialysis-infections",
+  "authors": ["Dr. Karen Thompson", "Dr. Michael Brown"],
+  "journal": "Infection Control & Hospital Epidemiology",
+  "doi": "10.1017/ice.2023.07.001",
+  "word_count": 208
+}

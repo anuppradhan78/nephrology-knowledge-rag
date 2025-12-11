@@ -1,0 +1,13 @@
+{
+  "id": "doc_008",
+  "title": "Living Donor Kidney Transplantation: Donor Evaluation and Long-term Follow-up",
+  "content": "Living donor kidney transplantation offers the best outcomes for recipients while maintaining acceptable risks for donors. Donor evaluation includes comprehensive medical, surgical, and psychosocial assessment. Medical criteria include normal kidney function (GFR >80 mL/min/1.73m²), absence of diabetes, hypertension, and proteinuria. Age limits vary but most centers accept donors up to 70 years. Imaging studies include CT angiography to assess vascular anatomy and exclude masses. Psychosocial evaluation ensures informed consent and absence of coercion. Laparoscopic nephrectomy is the standard approach, offering reduced morbidity compared to open surgery. Perioperative mortality is extremely low (<0.01%), with major complications occurring in <2% of cases. Long-term donor outcomes are generally excellent, with life expectancy similar to the general population. However, donors have a slightly increased risk of hypertension, proteinuria, and end-stage renal disease. Annual follow-up is recommended to monitor kidney function and cardiovascular health. Recent studies suggest that carefully selected donors maintain good quality of life and do not regret their decision. Ethical considerations include ensuring donor autonomy and minimizing financial barriers to evaluation and follow-up care.",
+  "publication_date": "2023-06-30",
+  "specialty": "transplant",
+  "evidence_level": "cohort_study",
+  "source_url": "https://example.com/living-donor-outcomes",
+  "authors": ["Dr. Christopher Lee", "Dr. Nancy Rodriguez", "Dr. Andrew Kim"],
+  "journal": "American Journal of Transplantation",
+  "doi": "10.1111/ajt.2023.06.002",
+  "word_count": 218
+}

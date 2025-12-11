@@ -1,0 +1,13 @@
+{
+  "id": "doc_004",
+  "title": "Diabetic Nephropathy: Pathophysiology and Treatment Strategies",
+  "content": "Diabetic nephropathy affects approximately 40% of patients with diabetes and is the leading cause of end-stage renal disease worldwide. The pathophysiology involves hyperglycemia-induced glomerular hyperfiltration, oxidative stress, and inflammatory pathways leading to progressive kidney damage. Early markers include microalbuminuria (30-300 mg/day), which may progress to overt proteinuria and declining GFR. ACE inhibitors and ARBs are first-line treatments, providing both cardiovascular and renal protection through reduction of intraglomerular pressure and proteinuria. Optimal glycemic control with HbA1c targets <7% can slow progression in early stages. SGLT2 inhibitors have emerged as important therapeutic agents, demonstrating significant renal and cardiovascular benefits in recent trials. Blood pressure control to <130/80 mmHg is recommended. Dietary protein restriction to 0.8 g/kg/day may be beneficial in advanced stages. Regular monitoring includes annual screening for microalbuminuria in all diabetic patients, with more frequent assessment in those with established nephropathy. Multidisciplinary care involving endocrinologists, nephrologists, and diabetes educators optimizes outcomes.",
+  "publication_date": "2023-05-08",
+  "specialty": "nephrology",
+  "evidence_level": "systematic_review",
+  "source_url": "https://example.com/diabetic-nephropathy",
+  "authors": ["Dr. Kevin Lee", "Dr. Rachel Adams"],
+  "journal": "Diabetes Care",
+  "doi": "10.2337/dc23-0508",
+  "word_count": 198
+}

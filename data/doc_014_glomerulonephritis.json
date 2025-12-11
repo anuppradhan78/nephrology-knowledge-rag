@@ -1,0 +1,13 @@
+{
+  "id": "doc_014",
+  "title": "Glomerulonephritis: Classification, Diagnosis, and Treatment Approaches",
+  "content": "Glomerulonephritis encompasses a group of diseases affecting the glomeruli, presenting with hematuria, proteinuria, hypertension, and reduced GFR. Classification includes primary (idiopathic) and secondary forms. Primary glomerulonephritis includes minimal change disease, focal segmental glomerulosclerosis, membranous nephropathy, and IgA nephropathy. Secondary causes include systemic lupus erythematosus, ANCA-associated vasculitis, and post-infectious glomerulonephritis. Diagnosis requires careful history, physical examination, laboratory studies, and often kidney biopsy. Urinalysis may show dysmorphic red blood cells, red cell casts, and proteinuria. Serologic studies include ANA, anti-dsDNA, ANCA, anti-GBM antibodies, and complement levels. Kidney biopsy provides definitive diagnosis through light microscopy, immunofluorescence, and electron microscopy. Treatment varies by specific diagnosis but often includes immunosuppressive therapy. Corticosteroids are first-line for many conditions, with steroid-sparing agents like cyclophosphamide, mycophenolate, or rituximab for severe or refractory cases. Supportive care includes ACE inhibitors for proteinuria reduction, blood pressure control, and management of complications. Prognosis varies widely, with some forms having excellent outcomes while others progress to end-stage renal disease despite treatment.",
+  "publication_date": "2023-05-20",
+  "specialty": "nephrology",
+  "evidence_level": "systematic_review",
+  "source_url": "https://example.com/glomerulonephritis-review",
+  "authors": ["Dr. Jennifer Liu", "Dr. David Wilson"],
+  "journal": "Journal of the American Society of Nephrology",
+  "doi": "10.1681/asn.2023.05.001",
+  "word_count": 215
+}

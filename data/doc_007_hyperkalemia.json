@@ -1,0 +1,13 @@
+{
+  "id": "doc_007",
+  "title": "Hyperkalemia Management in Chronic Kidney Disease Patients",
+  "content": "Hyperkalemia, defined as serum potassium >5.0 mEq/L, is a common and potentially life-threatening complication in CKD patients. The prevalence increases with declining GFR, affecting up to 50% of stage 4-5 CKD patients. Causes include reduced renal potassium excretion, medications (ACE inhibitors, ARBs, potassium-sparing diuretics), dietary indiscretion, and metabolic acidosis. Clinical manifestations range from asymptomatic to cardiac arrhythmias and paralysis. ECG changes include peaked T waves, prolonged PR interval, and widened QRS complex. Acute management involves calcium gluconate for cardioprotection, insulin/glucose and beta-agonists for intracellular potassium shift, and sodium bicarbonate in acidotic patients. Chronic management includes dietary potassium restriction (<2-3 g/day), medication adjustment, and newer potassium binders like patiromer and sodium zirconium cyclosilicate. These agents allow continuation of RAAS inhibitors while maintaining normokalemia. Regular monitoring is essential, with frequency depending on CKD stage and medication regimen. Patient education regarding dietary sources of potassium and medication adherence is crucial for long-term management.",
+  "publication_date": "2022-12-05",
+  "specialty": "nephrology",
+  "evidence_level": "systematic_review",
+  "source_url": "https://example.com/hyperkalemia-ckd",
+  "authors": ["Dr. Patricia Garcia", "Dr. Mark Johnson"],
+  "journal": "American Journal of Kidney Diseases",
+  "doi": "10.1053/j.ajkd.2022.12.001",
+  "word_count": 203
+}

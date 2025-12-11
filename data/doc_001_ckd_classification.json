@@ -1,0 +1,13 @@
+{
+  "id": "doc_001",
+  "title": "Chronic Kidney Disease: Evaluation, Classification, and Stratification",
+  "content": "Chronic kidney disease (CKD) is defined as kidney damage or glomerular filtration rate (GFR) <60 mL/min/1.73 m² for 3 months or more, irrespective of cause. The classification system divides CKD into 5 stages based on GFR: Stage 1 (GFR ≥90), Stage 2 (GFR 60-89), Stage 3a (GFR 45-59), Stage 3b (GFR 30-44), Stage 4 (GFR 15-29), and Stage 5 (GFR <15 or on dialysis). Early detection and management are crucial to slow progression and reduce cardiovascular complications. Risk factors include diabetes mellitus, hypertension, autoimmune diseases, polycystic kidney disease, and drug toxicity. Management involves blood pressure control, proteinuria reduction, glycemic control in diabetics, lifestyle modifications, and preparation for renal replacement therapy in advanced stages. Regular monitoring includes serum creatinine, estimated GFR, urinalysis, and cardiovascular risk assessment. Patient education about dietary modifications, medication adherence, and recognition of complications is essential for optimal outcomes.",
+  "publication_date": "2023-03-15",
+  "specialty": "nephrology",
+  "evidence_level": "systematic_review",
+  "source_url": "https://example.com/ckd-guidelines",
+  "authors": ["Dr. Sarah Johnson", "Dr. Michael Chen", "Dr. Lisa Rodriguez"],
+  "journal": "Journal of Nephrology",
+  "doi": "10.1016/j.nephrol.2023.03.001",
+  "word_count": 156
+}

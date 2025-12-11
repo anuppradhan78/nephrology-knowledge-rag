@@ -1,0 +1,13 @@
+{
+  "id": "doc_011",
+  "title": "Mineral and Bone Disorders in Chronic Kidney Disease: Pathophysiology and Treatment",
+  "content": "Chronic kidney disease-mineral and bone disorder (CKD-MBD) is a systemic disorder affecting mineral metabolism, bone health, and cardiovascular system. The pathophysiology involves decreased calcitriol production, phosphorus retention, and secondary hyperparathyroidism. FGF23 levels rise early in CKD, initially maintaining normal phosphorus levels but eventually contributing to bone disease and cardiovascular complications. Clinical manifestations include bone pain, fractures, vascular calcification, and increased mortality. Laboratory abnormalities include elevated phosphorus, PTH, and FGF23, with decreased 25-hydroxyvitamin D and calcitriol. Management involves phosphorus restriction (<800-1000 mg/day) and phosphate binders (calcium-based, sevelamer, lanthanum). PTH targets vary by CKD stage, with levels 2-9 times normal acceptable in dialysis patients. Vitamin D analogs (calcitriol, paricalcitol) and calcimimetics (cinacalcet, etelcalcetide) help control PTH. Bisphosphonates are generally avoided due to concerns about adynamic bone disease. Regular monitoring includes serum calcium, phosphorus, PTH, and alkaline phosphatase. Bone biopsy remains the gold standard for diagnosis but is rarely performed. Prevention of fractures through fall prevention and appropriate treatment of osteoporosis is important.",
+  "publication_date": "2023-03-28",
+  "specialty": "nephrology",
+  "evidence_level": "systematic_review",
+  "source_url": "https://example.com/ckd-mbd",
+  "authors": ["Dr. Maria Santos", "Dr. John Anderson"],
+  "journal": "Kidney International",
+  "doi": "10.1016/j.kint.2023.03.002",
+  "word_count": 219
+}

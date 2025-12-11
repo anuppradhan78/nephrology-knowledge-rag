@@ -1,0 +1,13 @@
+{
+  "id": "doc_013",
+  "title": "Immunosuppression Minimization Strategies in Kidney Transplantation",
+  "content": "Immunosuppression minimization aims to reduce drug-related toxicity while maintaining adequate immunosuppression to prevent rejection. Strategies include steroid withdrawal, calcineurin inhibitor minimization, and conversion to less toxic agents. Steroid withdrawal protocols typically involve gradual tapering over 3-6 months post-transplant in low-risk recipients. Benefits include improved cardiovascular risk profile, bone health, and cosmetic effects. However, increased rejection risk requires careful patient selection. Calcineurin inhibitor minimization or withdrawal may preserve kidney function and reduce cardiovascular toxicity. mTOR inhibitors (sirolimus, everolimus) can facilitate CNI reduction but carry risks of proteinuria, hyperlipidemia, and impaired wound healing. Belatacept, a costimulation blocker, offers CNI-free immunosuppression with superior kidney function but increased rejection risk in EBV-negative recipients. Biomarkers including donor-specific antibodies, gene expression profiling, and immune monitoring may guide individualized protocols. Operational tolerance, the holy grail of transplantation, remains elusive but is the subject of ongoing research. Risk stratification based on immunologic risk, donor characteristics, and recipient factors is essential for successful minimization. Long-term studies are needed to determine optimal strategies balancing efficacy and safety.",
+  "publication_date": "2022-10-25",
+  "specialty": "transplant",
+  "evidence_level": "RCT",
+  "source_url": "https://example.com/immunosuppression-minimization",
+  "authors": ["Dr. Richard Davis", "Dr. Sarah Kim", "Dr. Paul Martinez"],
+  "journal": "Transplantation",
+  "doi": "10.1097/tp.2022.10.003",
+  "word_count": 226
+}

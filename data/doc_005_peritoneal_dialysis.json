@@ -1,0 +1,13 @@
+{
+  "id": "doc_005",
+  "title": "Peritoneal Dialysis: Patient Selection and Clinical Outcomes",
+  "content": "Peritoneal dialysis (PD) utilizes the peritoneal membrane as a natural filter for solute and fluid removal. Patient selection criteria include adequate residual renal function, absence of severe abdominal adhesions, and patient motivation for self-care. Contraindications include severe inflammatory bowel disease, extensive abdominal surgery, and inability to perform exchanges. Two main modalities exist: continuous ambulatory peritoneal dialysis (CAPD) and automated peritoneal dialysis (APD). CAPD involves 3-4 manual exchanges daily, while APD uses a cycler machine for overnight exchanges. Advantages include preservation of residual renal function, hemodynamic stability, and lifestyle flexibility. Complications include peritonitis (0.2-0.5 episodes per patient-year), catheter-related infections, and membrane failure. Peritonitis prevention involves strict aseptic technique and patient education. Treatment typically requires intraperitoneal antibiotics. Technique survival is approximately 70% at 2 years and 50% at 5 years. Patient survival is comparable to hemodialysis in the first 2-3 years, with some studies suggesting advantages in elderly patients and those with residual renal function.",
+  "publication_date": "2023-02-14",
+  "specialty": "dialysis",
+  "evidence_level": "cohort_study",
+  "source_url": "https://example.com/peritoneal-dialysis",
+  "authors": ["Dr. Susan Miller", "Dr. James Wilson"],
+  "journal": "Peritoneal Dialysis International",
+  "doi": "10.3747/pdi.2023.02.001",
+  "word_count": 207
+}

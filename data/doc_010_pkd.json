@@ -1,0 +1,13 @@
+{
+  "id": "doc_010",
+  "title": "Polycystic Kidney Disease: Genetics, Pathophysiology, and Emerging Therapies",
+  "content": "Autosomal dominant polycystic kidney disease (ADPKD) is the most common inherited kidney disorder, affecting 1 in 400-1000 individuals. Mutations in PKD1 (85% of cases) and PKD2 (15% of cases) genes lead to defective polycystin proteins and abnormal cellular signaling. The disease is characterized by progressive cyst formation and enlargement, leading to kidney enlargement and eventual kidney failure. Clinical manifestations include flank pain, hematuria, hypertension, and kidney stones. Extrarenal features include liver cysts, intracranial aneurysms, and cardiac valve abnormalities. Diagnosis relies on imaging criteria based on age and family history, with genetic testing reserved for atypical cases. Management focuses on blood pressure control, pain management, and treatment of complications. Tolvaptan, a vasopressin V2 receptor antagonist, is the first FDA-approved therapy specifically for ADPKD, shown to slow kidney function decline and reduce kidney volume growth. However, its use requires careful monitoring for hepatotoxicity. Emerging therapies target various pathways including mTOR, AMPK, and somatostatin receptors. Lifestyle modifications include adequate hydration, sodium restriction, and regular exercise. Genetic counseling is important for family planning decisions.",
+  "publication_date": "2022-09-18",
+  "specialty": "nephrology",
+  "evidence_level": "RCT",
+  "source_url": "https://example.com/pkd-therapies",
+  "authors": ["Dr. Steven Clark", "Dr. Lisa Chen"],
+  "journal": "Nature Reviews Nephrology",
+  "doi": "10.1038/s41581-022-00618-4",
+  "word_count": 224
+}

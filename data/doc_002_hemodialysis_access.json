@@ -1,0 +1,13 @@
+{
+  "id": "doc_002",
+  "title": "Hemodialysis Access: A Comprehensive Review of Arteriovenous Fistulas",
+  "content": "Arteriovenous fistulas (AVF) represent the gold standard for hemodialysis vascular access due to superior patency rates and lower infection risk compared to grafts and catheters. The creation of an AVF involves surgical anastomosis between an artery and vein, typically in the non-dominant arm. Maturation requires 6-8 weeks, during which the vein develops increased flow and wall thickness. Pre-operative vascular mapping using duplex ultrasound is essential to assess vessel suitability. Minimum vessel diameters of 2mm for arteries and 2.5mm for veins are generally required. Common configurations include radiocephalic, brachiocephalic, and brachiobasilic fistulas. Complications include failure to mature (20-50% of cases), stenosis, thrombosis, steal syndrome, and aneurysm formation. Regular surveillance using physical examination, flow measurements, and imaging helps detect problems early. Percutaneous interventions including balloon angioplasty and stent placement can salvage failing access. Patient education regarding access care, including proper hygiene and recognition of complications, is crucial for long-term success.",
+  "publication_date": "2023-01-20",
+  "specialty": "dialysis",
+  "evidence_level": "RCT",
+  "source_url": "https://example.com/avf-review",
+  "authors": ["Dr. Robert Kim", "Dr. Amanda White"],
+  "journal": "Dialysis & Transplantation",
+  "doi": "10.1097/dt.2023.01.002",
+  "word_count": 189
+}

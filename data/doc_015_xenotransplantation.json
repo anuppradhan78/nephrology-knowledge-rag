@@ -1,0 +1,13 @@
+{
+  "id": "doc_015",
+  "title": "Xenotransplantation: Current Status and Future Prospects in Kidney Transplantation",
+  "content": "Xenotransplantation using genetically modified pig kidneys represents a potential solution to the organ shortage crisis. Recent advances in genetic engineering have addressed major barriers including hyperacute rejection, coagulation dysfunction, and physiologic incompatibilities. Key genetic modifications include knockout of pig antigens (GGTA1, CMAH, B4GALNT2) and addition of human complement regulatory proteins (CD46, CD55, CD59). Additional modifications target coagulation (human thrombomodulin, EPCR) and physiologic differences (human growth hormone receptor). Preclinical studies in non-human primates have achieved survival times exceeding 400 days with some modifications. The first clinical xenotransplantation procedures were performed in brain-dead patients, providing valuable data on organ function and immune responses. Challenges remain including potential xenozoonosis, ethical considerations, and regulatory frameworks. The FDA has established guidelines for clinical trials requiring extensive preclinical data and risk mitigation strategies. Immunosuppressive protocols may need modification due to species differences in drug metabolism and immune responses. Long-term studies are needed to assess chronic rejection patterns and organ durability. If successful, xenotransplantation could provide unlimited organ availability and planned procedures rather than emergency transplantation. However, significant scientific and regulatory hurdles remain before clinical implementation.",
+  "publication_date": "2023-08-10",
+  "specialty": "transplant",
+  "evidence_level": "cohort_study",
+  "source_url": "https://example.com/xenotransplantation-review",
+  "authors": ["Dr. Alexander Chen", "Dr. Rebecca Johnson", "Dr. Mark Thompson"],
+  "journal": "Nature Medicine",
+  "doi": "10.1038/s41591-023-02456-1",
+  "word_count": 234
+}

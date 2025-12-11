@@ -1,0 +1,13 @@
+{
+  "id": "doc_003",
+  "title": "Kidney Transplantation: Immunosuppressive Protocols and Long-term Outcomes",
+  "content": "Kidney transplantation remains the optimal treatment for end-stage renal disease, offering superior survival and quality of life compared to dialysis. Modern immunosuppressive protocols typically include induction therapy with anti-thymocyte globulin or basiliximab, followed by maintenance therapy with tacrolimus, mycophenolate, and corticosteroids. The goal is to prevent rejection while minimizing toxicity. Acute rejection occurs in 10-15% of recipients within the first year, with most episodes being reversible with prompt treatment. Chronic allograft nephropathy remains the leading cause of late graft loss. Long-term complications include cardiovascular disease, malignancy, bone disease, and opportunistic infections. Post-transplant monitoring includes regular assessment of graft function, drug levels, and screening for complications. Patient survival at 1, 5, and 10 years is approximately 98%, 90%, and 75% respectively for deceased donor transplants. Living donor transplants demonstrate superior outcomes with 1, 5, and 10-year survival rates of 99%, 95%, and 85%. Adherence to immunosuppressive medications is critical, with non-adherence being a major risk factor for graft loss.",
+  "publication_date": "2022-11-10",
+  "specialty": "transplant",
+  "evidence_level": "cohort_study",
+  "source_url": "https://example.com/transplant-outcomes",
+  "authors": ["Dr. Jennifer Park", "Dr. David Thompson", "Dr. Maria Gonzalez"],
+  "journal": "Transplantation Proceedings",
+  "doi": "10.1016/j.transproceed.2022.11.003",
+  "word_count": 201
+}

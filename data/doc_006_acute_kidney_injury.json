@@ -1,0 +1,13 @@
+{
+  "id": "doc_006",
+  "title": "Acute Kidney Injury: Recognition, Prevention, and Management",
+  "content": "Acute kidney injury (AKI) is defined by rapid decline in kidney function, characterized by increased serum creatinine or decreased urine output. The KDIGO criteria classify AKI into three stages based on creatinine elevation and urine output. Common causes include prerenal (volume depletion, hypotension), intrinsic (acute tubular necrosis, glomerulonephritis), and postrenal (obstruction) etiologies. Hospital-acquired AKI affects 10-15% of hospitalized patients and is associated with increased mortality and healthcare costs. Prevention strategies include avoiding nephrotoxic medications, maintaining adequate hydration, and monitoring high-risk patients. Management involves identifying and treating underlying causes, optimizing fluid balance, and avoiding further kidney injury. Renal replacement therapy may be required in severe cases with uremia, fluid overload, or electrolyte abnormalities. Recovery patterns vary, with some patients returning to baseline function while others develop chronic kidney disease. Early nephrology consultation improves outcomes in severe AKI. Biomarkers such as NGAL and KIM-1 may enable earlier detection than traditional creatinine-based criteria.",
+  "publication_date": "2023-04-22",
+  "specialty": "nephrology",
+  "evidence_level": "RCT",
+  "source_url": "https://example.com/aki-management",
+  "authors": ["Dr. Thomas Brown", "Dr. Emily Davis"],
+  "journal": "Critical Care Medicine",
+  "doi": "10.1097/ccm.2023.04.001",
+  "word_count": 186
+}

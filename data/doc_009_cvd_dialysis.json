@@ -1,0 +1,13 @@
+{
+  "id": "doc_009",
+  "title": "Cardiovascular Disease in Dialysis Patients: Risk Factors and Management",
+  "content": "Cardiovascular disease is the leading cause of mortality in dialysis patients, with rates 10-20 times higher than the general population. Traditional risk factors include hypertension, diabetes, and dyslipidemia, while non-traditional factors include chronic inflammation, oxidative stress, and mineral bone disorders. Coronary artery disease affects 40-85% of dialysis patients at initiation. Management strategies include optimal blood pressure control, typically targeting pre-dialysis BP <140/90 mmHg. Statin therapy is recommended for primary prevention in patients with diabetes or known cardiovascular disease. Beta-blockers and ACE inhibitors provide cardiovascular protection but require careful monitoring for hyperkalemia and hypotension. Mineral bone disorder management involves phosphorus control through dietary restriction and phosphate binders, with target levels <5.5 mg/dL. Vitamin D analogs and calcimimetics help manage secondary hyperparathyroidism. Anemia correction with ESAs targeting hemoglobin 10-12 g/dL may reduce cardiovascular events. Volume management through appropriate dry weight assessment and ultrafiltration rates <10-13 mL/kg/hr reduces cardiac stress. Regular cardiovascular screening and aggressive risk factor modification are essential for improving outcomes in this high-risk population.",
+  "publication_date": "2023-01-12",
+  "specialty": "dialysis",
+  "evidence_level": "systematic_review",
+  "source_url": "https://example.com/cvd-dialysis",
+  "authors": ["Dr. Michelle Wong", "Dr. Robert Taylor"],
+  "journal": "Clinical Journal of the American Society of Nephrology",
+  "doi": "10.2215/cjn.2023.01.001",
+  "word_count": 212
+}
